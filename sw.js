@@ -1,4 +1,4 @@
-const CACHE_NAME = 'elternkompass-v1';
+const CACHE_NAME = 'elternkompass-v2';
 const APP_SHELL = [
   './',
   './index.html',
